@@ -1,0 +1,5 @@
+{
+  "name": "28-teste - Downtime",
+  "description": "A high-performance monitoring dashboard for GWM production history, fetching real-time data from local MES APIs across multiple assembly stations with intelligent deduplication and visual analytics.",
+  "requestFramePermissions": []
+}
